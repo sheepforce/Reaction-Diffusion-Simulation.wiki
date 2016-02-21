@@ -39,3 +39,21 @@ The equation describing the speed of flow in the pipe with respect to the x and 
 
 
 This assumes laminar flow and vadd would have to be 0 for exact laminar flow. This function is also used to determine if a grid point is inside (positive flow) or outside the pipe (negative flow).
+
+Changes in Concentration for a grid point are calculated by multiplication with finite time steps. Outflow from current point reduces concentration in this cell, inflow from previous cell in z-direction increases concentration.
+
+## Diffusion
+
+Diffusion is described by the equation
+
+![](http://mathurl.com/hn25gh5.png)
+
+The Laplace (Nabla square) is implemented on grid as
+
+![](http://mathurl.com/z6rzo4k.png)
+
+![](http://mathurl.com/gkuxe8t.png)
+
+![](http://mathurl.com/hxs2g5h.png)
+
+therefore the central grid point gets multiplied with -6 and all direct neighbours with 1. The sum of this tensor gives the numerical value of the laplacian on the concentration. 
