@@ -56,4 +56,8 @@ The Laplace (Nabla square) is implemented on grid as
 
 ![](http://mathurl.com/hxs2g5h.png)
 
-therefore the central grid point gets multiplied with -6 and all direct neighbours with 1. The sum of this tensor gives the numerical value of the laplacian on the concentration. 
+therefore the central grid point gets multiplied with -6 and all direct neighbours with 1. The sum of this tensor gives the numerical value of the laplacian on the concentration.
+
+## Integration
+
+Differential equations for reaction kinetics, diffusion and flow are solved by an Euler integrator. For reaction kinetics, where rate constants can spawn over many magnitudes, an Runge-Kutta Integrator in 4th order has also been implemented.
