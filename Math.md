@@ -36,11 +36,15 @@ The equation describing the speed of flow in the pipe with respect to the x and 
 
 ![](http://mathurl.com/jlcap4q.png)
 
-![](http://mathurl.com/jblekss.png)
-
 This assumes laminar flow and vadd would have to be 0 for exact laminar flow. This function is also used to determine if a grid point is inside (positive flow) or outside the pipe (negative flow).
 
 Changes in Concentration for a grid point are calculated by multiplication with finite time steps. Outflow from current point reduces concentration in this cell, inflow from previous cell in z-direction increases concentration.
+
+![](http://mathurl.com/jblekss.png)
+
+The flow speed on the grid is calculated by simple scaling
+
+![](http://mathurl.com/j7xm6ad.png)
 
 ## Diffusion
 
