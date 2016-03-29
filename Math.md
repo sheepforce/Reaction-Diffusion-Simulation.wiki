@@ -62,6 +62,8 @@ The Laplace (Nabla square) is implemented on grid as
 
 therefore the central grid point gets multiplied with -6 and all direct neighbours with 1. The sum of this tensor gives the numerical value of the laplacian on the concentration.
 
+Diffusion constants are scaled to grid units.
+
 
 ## Integration
 
